@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "demo": true,
+  "reviews": [
+    {
+      "id": "QA01",
+      "file": "sample.mp4",
+      "permission": "owned",
+      "source_id": "DEMO-OUTPUT",
+      "market": "US",
+      "locale": "en-US",
+      "observed_on": "2026-01-01",
+      "variant_id": "V01",
+      "target_resolution": "768P",
+      "watchlist": [
+        {
+          "fact_id": "F04",
+          "phrases": [
+            "100% waterproof"
+          ]
+        }
+      ],
+      "safe_area": {
+        "left": 0.05,
+        "top": 0.06,
+        "right": 0.95,
+        "bottom": 0.88
+      }
+    }
+  ]
+}
+

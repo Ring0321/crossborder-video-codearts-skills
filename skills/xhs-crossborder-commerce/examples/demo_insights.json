@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "demo": true,
+  "description": "合成示例，仅演示数据处理和跨语言语义匹配，不代表真实平台查询或用户反馈。",
+  "target_markets": ["US", "JP", "DE"],
+  "similarity_threshold": 0.55,
+  "keywords": [
+    {"id": "INS-K01", "root": "通勤收纳包", "parent": "通勤收纳包", "term": "通勤收纳包怎么选", "market": "CN", "locale": "zh-CN", "platform": "小红书", "observed_on": "2026-11-03", "locator": "demo://xhs/keyword/commute-a", "permission": "user_provided", "level": 1, "rank": 1, "evidence": {"note": "模拟记录，非真实搜索建议", "screenshot": ""}},
+    {"id": "INS-K01-copy", "root": "通勤收纳包", "parent": "通勤收纳包", "term": "通勤收纳包怎么选", "market": "CN", "locale": "zh-CN", "platform": "小红书", "observed_on": "2026-11-03", "locator": "demo://xhs/keyword/commute-a", "permission": "user_provided", "level": 1, "rank": 1, "evidence": {"note": "同一模拟记录的重复导入", "screenshot": ""}},
+    {"id": "INS-K02", "root": "通勤收纳包", "parent": "INS-K01", "term": "通勤收纳包怎么选 拉链", "market": "CN", "locale": "zh-CN", "platform": "小红书", "observed_on": "2026-11-03", "locator": "demo://xhs/keyword/commute-b", "permission": "user_provided", "level": 2, "rank": 1},
+    {"id": "INS-K03", "root": "通勤收纳包", "parent": "通勤收纳包", "term": "通勤收纳包价格", "market": "CN", "locale": "zh-CN", "platform": "小红书", "observed_on": "2026-11-03", "locator": "demo://xhs/keyword/commute-a", "permission": "user_provided", "level": 1, "rank": 2},
+    {"id": "INS-K04", "root": "通勤收纳包", "parent": "通勤收纳包", "term": "通勤收纳包怎么选", "market": "CN", "locale": "zh-CN", "platform": "小红书", "observed_on": "2026-11-11", "locator": "demo://xhs/keyword/commute-c", "permission": "user_provided", "level": 1},
+    {"id": "INS-K05", "root": "小物收纳", "parent": "小物收纳", "term": "小物收纳袋尺寸", "market": "CN", "locale": "zh-CN", "platform": "小红书", "observed_on": "2026-11-03", "locator": "demo://xhs/keyword/small-items", "permission": "user_provided", "level": 1, "rank": 1},
+    {"id": "INS-K06", "root": "commuter pouch", "parent": "commuter pouch", "term": "commuter pouch price", "market": "US", "locale": "en-US", "platform": "模拟当地搜索", "observed_on": "2026-11-04", "locator": "demo://us/keyword/commute", "permission": "user_provided", "level": 1},
+    {"id": "INS-K07", "root": "commuter pouch", "parent": "commuter pouch", "term": "commuter pouch price", "market": "GB", "locale": "en-GB", "platform": "模拟当地搜索", "observed_on": "2026-11-04", "locator": "demo://gb/keyword/commute", "permission": "user_provided", "level": 1},
+    {"id": "INS-K08", "root": "通勤收纳包", "parent": "通勤收纳包", "term": "通勤收纳包售后", "market": "CN", "locale": "zh-CN", "platform": "小红书", "observed_on": "2026-11-11", "locator": "demo://xhs/keyword/unknown", "permission": "unknown", "level": 1}
+  ],
+  "observations": [
+    {"id": "INS-X01", "kind": "red_note", "market": "CN", "locale": "zh-CN", "platform": "小红书", "observed_on": "2026-11-03", "locator": "demo://xhs/note/commute-1", "permission": "user_provided", "concept": "commute_small_items", "text": "通勤包里钥匙和数据线经常散乱，需要收纳袋整理小件物品。", "search_terms": ["通勤收纳包怎么选", "小物收纳袋"]},
+    {"id": "INS-X01-copy", "kind": "red_note", "market": "CN", "locale": "zh-CN", "platform": "小红书", "observed_on": "2026-11-03", "locator": "demo://xhs/note/commute-1", "permission": "user_provided", "concept": "commute_small_items", "text": "通勤包里钥匙和数据线经常散乱，需要收纳袋整理小件物品。"},
+    {"id": "INS-X02", "kind": "red_note", "market": "CN", "locale": "zh-CN", "platform": "小红书", "observed_on": "2026-11-05", "locator": "demo://xhs/note/commute-2", "permission": "user_provided", "concept": "commute_small_items", "text": "通勤背包里的耳机和钥匙难找，希望有可以快速找到小件物品的小袋。"},
+    {"id": "INS-X03", "kind": "red_note", "market": "CN", "locale": "zh-CN", "platform": "小红书", "observed_on": "2026-11-05", "locator": "demo://xhs/note/zip-1", "permission": "user_provided", "concept": "zipper_smooth", "text": "收纳袋的拉链经常卡住，找东西的时候不好打开。", "search_terms": ["通勤收纳包拉链"]},
+    {"id": "INS-US01", "kind": "market_review", "market": "US", "locale": "en-US", "platform": "模拟美国电商评价", "observed_on": "2026-11-06", "locator": "demo://us/review/commute-1", "permission": "user_provided", "concept": "commute_small_items", "text": "I need a pouch to organize keys and cables in my commuter bag."},
+    {"id": "INS-US01-copy", "kind": "market_review", "market": "US", "locale": "en-US", "platform": "模拟美国电商评价", "observed_on": "2026-11-06", "locator": "demo://us/review/commute-1", "permission": "user_provided", "concept": "commute_small_items", "text": "I need a pouch to organize keys and cables in my commuter bag."},
+    {"id": "INS-US02", "kind": "market_review", "market": "US", "locale": "en-US", "platform": "模拟美国电商评价", "observed_on": "2026-11-06", "locator": "demo://us/review/commute-2", "permission": "user_provided", "concept": "commute_small_items", "text": "My commuter bag has built-in pockets for keys and cables; I do not need a separate organizer pouch."},
+    {"id": "INS-US03", "kind": "market_search", "market": "US", "locale": "en-US", "platform": "模拟美国搜索", "observed_on": "2026-11-06", "locator": "demo://us/search/coffee", "permission": "user_provided", "concept": "coffee", "text": "Fresh coffee beans are great for espresso."},
+    {"id": "INS-US04", "kind": "market_review", "market": "US", "locale": "en-US", "platform": "模拟美国电商评价", "observed_on": "2026-11-06", "locator": "demo://us/review/zip-1", "permission": "user_provided", "concept": "zipper_smooth", "text": "The zipper on my organizer pouch keeps getting stuck."},
+    {"id": "INS-JP01", "kind": "market_review", "market": "JP", "locale": "ja-JP", "platform": "模拟日本电商评价", "observed_on": "2026-11-08", "locator": "demo://jp/review/commute-1", "permission": "user_provided", "concept": "commute_small_items", "text": "通勤バッグの鍵やケーブルを整理できる小物入れが欲しい。"},
+    {"id": "INS-JP02", "kind": "market_review", "market": "JP", "locale": "ja-JP", "platform": "模拟日本电商评价", "observed_on": "2026-11-08", "locator": "demo://jp/review/zip-1", "permission": "user_provided", "concept": "zipper_smooth", "text": "ポーチのファスナーが引っ掛かって開けにくい。"},
+    {"id": "INS-DE01", "kind": "market_review", "market": "DE", "locale": "de-DE", "platform": "模拟德国电商评价", "observed_on": "2026-11-08", "locator": "demo://de/review/unverified", "permission": "unknown", "concept": "commute_small_items", "text": "Ich möchte Schlüssel und Kabel in einer kleinen Tasche aufbewahren."}
+  ],
+  "relations": [
+    {"anchor_id": "INS-X01", "source_id": "INS-US01", "stance": "support", "confirmed": true, "note": "模拟人工标注：原文明确表达需要整理钥匙和线材。"},
+    {"anchor_id": "INS-X01", "source_id": "INS-US01-copy", "stance": "support", "confirmed": true, "note": "模拟人工标注：同一来源重复记录，不算独立证据。"},
+    {"anchor_id": "INS-X01", "source_id": "INS-US02", "stance": "oppose", "confirmed": true, "note": "模拟人工标注：消费者表示现有内置口袋足够，不需额外收纳袋。"},
+    {"anchor_id": "INS-X03", "source_id": "INS-JP02", "stance": "support", "confirmed": true, "note": "模拟人工标注：使用过程均出现拉链卡住的问题。"},
+    {"anchor_id": "INS-X03", "source_id": "INS-US04", "stance": "support", "confirmed": false, "note": "待人工复核，系统不能自动将其计为支持。"}
+  ]
+}

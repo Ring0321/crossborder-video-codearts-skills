@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "demo": true,
+  "cases": [
+    {
+      "id": "plan",
+      "required": true,
+      "environment": "staging",
+      "input_type": "simulated"
+    },
+    {
+      "id": "hash-rejection",
+      "required": true,
+      "environment": "staging",
+      "input_type": "simulated"
+    },
+    {
+      "id": "live-qa",
+      "required": true,
+      "environment": "production",
+      "input_type": "real"
+    }
+  ],
+  "results": [
+    {
+      "case_id": "plan",
+      "status": "passed",
+      "executed": true,
+      "environment": "staging",
+      "input_type": "simulated",
+      "evidence": "example-only/plan-report.json"
+    },
+    {
+      "case_id": "hash-rejection",
+      "status": "passed",
+      "executed": true,
+      "environment": "staging",
+      "input_type": "simulated",
+      "evidence": "example-only/rejection-report.json"
+    },
+    {
+      "case_id": "live-qa",
+      "status": "not_run",
+      "executed": false,
+      "environment": "production",
+      "input_type": "real",
+      "evidence": ""
+    }
+  ]
+}
+

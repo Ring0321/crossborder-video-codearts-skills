@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "demo": true,
+  "campaign": {
+    "title": "旅行收纳包美国市场短视频练习",
+    "direction": "export",
+    "market": "US",
+    "audience": "关注通勤和短途旅行小件收纳的美国成年消费者（模拟人群假设）",
+    "goal": "验证小件收纳场景的两种开场表达，准备 TikTok Shop US 商品样片与 Amazon 横版商品细节样片。"
+  },
+  "product": {
+    "sku": "DEMO-POUCH-01",
+    "name": "灰色旅行收纳包（模拟商品）",
+    "facts": [
+      {"id": "F01", "kind": "appearance", "statement": "灰色长方形软包，黑色拉链，外观无品牌文字。", "source_ids": ["P01"], "confirmed": true},
+      {"id": "F02", "kind": "usage", "statement": "用于分类整理日常随身小件。", "source_ids": ["P01"], "confirmed": true},
+      {"id": "F03", "kind": "appearance", "statement": "包体顶部使用拉链闭合，车线和结构以模拟参考图为准。", "source_ids": ["P01"], "confirmed": true},
+      {"id": "F04", "kind": "performance", "statement": "完全防水。", "source_ids": ["X03"], "confirmed": false}
+    ],
+    "assets": [
+      {"id": "A01", "role": "main", "file": "demo_main.png", "description": "本技能自制模拟商品正面图，灰色包体与黑色拉链。", "rights": "owned", "source_ids": ["A01-SRC"]},
+      {"id": "A02", "role": "detail", "file": "demo_detail.png", "description": "同一模拟包体的拉链和车线细节示意图。", "rights": "owned", "source_ids": ["A01-SRC"]},
+      {"id": "A03", "role": "reference", "file": "", "description": "假设看到的竞品防水演示，仅作为调研线索。", "rights": "reference_only", "source_ids": ["X03"]}
+    ]
+  },
+  "sources": [
+    {"id": "X01", "kind": "red_note", "platform": "小红书", "market": "CN", "observed_on": "2026-11-10", "period": "模拟摘录", "locator": "demo://red-note/organizing", "permission": "public_reference", "summary": "模拟观察：用户讨论通勤包内的钥匙、线材等小物难找，关心分类和便携。"},
+    {"id": "X02", "kind": "red_search", "platform": "小红书", "market": "CN", "observed_on": "2026-11-10", "period": "模拟关键词观察", "locator": "demo://red-search/travel-pouch", "permission": "user_provided", "summary": "模拟线索：旅行收纳、桌面收纳是可能的搜索场景；未提供真实搜索指数。"},
+    {"id": "X03", "kind": "red_note", "platform": "小红书", "market": "CN", "observed_on": "2026-11-10", "period": "模拟摘录", "locator": "demo://red-note/waterproof", "permission": "public_reference", "summary": "模拟观察：有用户问防水功能；这与当前商品是否防水是两个问题。"},
+    {"id": "M01", "kind": "market_search", "platform": "Google Trends", "market": "US", "observed_on": "2026-11-11", "period": "模拟的同窗关键词比较", "locator": "demo://us-search/travel-pouch", "permission": "public_reference", "summary": "模拟当地需求线索：搜索表达围绕 travel organizer 和 small essentials，不含实际趋势数值。"},
+    {"id": "M02", "kind": "market_review", "platform": "Amazon US", "market": "US", "observed_on": "2026-11-11", "period": "模拟评论整理", "locator": "demo://us-review/organizer", "permission": "public_reference", "summary": "模拟当地评价线索：消费者讨论小物放在一起和便于取用；没有真实评价数量或订单。"},
+    {"id": "M03", "kind": "market_review", "platform": "用户提供的美国市场访谈", "market": "US", "observed_on": "2026-11-12", "period": "模拟反向线索", "locator": "demo://us-interview/waterproof", "permission": "user_provided", "summary": "模拟反向线索：通勤用户更关注取用方式，未确认防水为核心需求。"},
+    {"id": "P01", "kind": "product_record", "platform": "模拟产品资料卡", "market": "GLOBAL", "observed_on": "2026-11-09", "locator": "demo://product-spec/DEMO-POUCH-01", "permission": "owned", "summary": "仅用于演练的商品规格：灰色长方形收纳软包，黑色拉链，无品牌文字，用于随身小物整理。无防水或认证资料。"},
+    {"id": "A01-SRC", "kind": "material_record", "platform": "本技能模拟素材", "market": "GLOBAL", "observed_on": "2026-11-09", "locator": "demo://asset/handmade-pouch-illustrations", "permission": "owned", "summary": "本技能包内自行绘制的模拟素材，可用于演示流程，无真实客户或竞品素材。"}
+  ],
+  "needs": [
+    {"id": "H01", "insight": "短途旅行或通勤时需要把零散小物整理在一起。", "red_sources": ["X01", "X02"], "search_terms": ["travel organizer pouch", "small essentials organizer"], "market_evidence": [{"source_id": "M01", "stance": "support"}, {"source_id": "M02", "stance": "support"}]},
+    {"id": "H02", "insight": "防水能否成为强卖点。", "red_sources": ["X03"], "search_terms": ["organizer pouch waterproof concerns"], "market_evidence": [{"source_id": "M03", "stance": "oppose"}]},
+    {"id": "H03", "insight": "桌面小件收纳是否是当地购买场景。", "red_sources": ["X02"], "search_terms": ["desk essentials pouch", "small item storage desk"], "market_evidence": []}
+  ],
+  "variants": [
+    {
+      "id": "V01", "need_id": "H01", "channel": "tiktok_shop_us", "locale": "en-US", "duration": 15,
+      "title": "场景式开场", "scene": "自然光、通勤桌面与无品牌小物，保持主图中的同一灰色收纳包。", "cta": "See the product details.",
+      "creative": {"type": "problem", "fields": {"problem": "通勤小物分散", "solution": "展示收纳包与分类整理的真实使用方式", "proof": "已确认商品用途与拉链结构，采用主图及细节图", "limits": "不展示或承诺防水、容量、认证、价格或时效"}},
+      "shots": [
+        {"start": 0, "end": 4.5, "visual": "前 3 秒呈现零散钥匙与线材，灰色收纳包进入画面并展示整体；商品外观按主图。", "voice": "Loose essentials everywhere?", "overlay": "Travel essentials", "fact_ids": ["F01", "F02"], "asset_ids": ["A01"]},
+        {"start": 4.5, "end": 11.3, "visual": "手部把小件靠近包体整理，用稳定近景演示拉链开合，不展示未提供的内部结构。", "voice": "Keep everyday small items together.", "overlay": "Keep small items together", "fact_ids": ["F02", "F03"], "asset_ids": ["A01", "A02"]},
+        {"start": 11.3, "end": 15, "visual": "从灰色包体整体切到实际拉链及车线细节，留出字幕位置，以商品定格结束。", "voice": "See the product details.", "overlay": "See the details", "fact_ids": ["F01", "F03"], "asset_ids": ["A01", "A02"]}
+      ],
+      "test": {"id": "TEST-HOOK", "variable": "hook", "primary_metric": "hold_3s_pct"}
+    },
+    {
+      "id": "V02", "need_id": "H01", "channel": "tiktok_shop_us", "locale": "en-US", "duration": 15,
+      "title": "问题式开场", "scene": "自然光、通勤桌面与无品牌小物，保持主图中的同一灰色收纳包。", "cta": "See the product details.",
+      "creative": {"type": "problem", "fields": {"problem": "通勤小物分散", "solution": "展示收纳包与分类整理的真实使用方式", "proof": "已确认商品用途与拉链结构，采用主图及细节图", "limits": "不展示或承诺防水、容量、认证、价格或时效"}},
+      "shots": [
+        {"start": 0, "end": 4.5, "visual": "前 3 秒呈现零散钥匙与线材，灰色收纳包进入画面并展示整体；商品外观按主图。", "voice": "Small items hard to find?", "overlay": "Looking for your essentials?", "fact_ids": ["F01", "F02"], "asset_ids": ["A01"]},
+        {"start": 4.5, "end": 11.3, "visual": "手部把小件靠近包体整理，用稳定近景演示拉链开合，不展示未提供的内部结构。", "voice": "Keep everyday small items together.", "overlay": "Keep small items together", "fact_ids": ["F02", "F03"], "asset_ids": ["A01", "A02"]},
+        {"start": 11.3, "end": 15, "visual": "从灰色包体整体切到实际拉链及车线细节，留出字幕位置，以商品定格结束。", "voice": "See the product details.", "overlay": "See the details", "fact_ids": ["F01", "F03"], "asset_ids": ["A01", "A02"]}
+      ],
+      "test": {"id": "TEST-HOOK", "variable": "hook", "primary_metric": "hold_3s_pct"}
+    },
+    {
+      "id": "V03", "need_id": "H03", "channel": "amazon_sponsored_brands_video", "locale": "en-US", "duration": 12,
+      "title": "桌面整理横版探索", "scene": "自然光桌面，留足横屏空间展示包体与无品牌小件。", "cta": "Explore the product details.",
+      "creative": {"type": "detail", "fields": {"parts": "灰色包体、顶部黑色拉链与车线", "detail_reference": "A01 正面示意、A02 拉链细节示意", "texture": "按参考图保留灰色可见表面"}},
+      "shots": [
+        {"start": 0, "end": 3.6, "visual": "以商品为主角，灰色包体居中，旁边摆放少量无品牌小件。", "voice": "", "overlay": "Small-essentials organizer", "fact_ids": ["F01", "F02"], "asset_ids": ["A01"]},
+        {"start": 3.6, "end": 9, "visual": "轻微推镜展示黑色拉链操作和车线，保持商品颜色与形状。", "voice": "", "overlay": "Zip closure", "fact_ids": ["F01", "F03"], "asset_ids": ["A02"]},
+        {"start": 9, "end": 12, "visual": "突出拉链与商品关键细节并保留安全留白，适于静音观看。", "voice": "", "overlay": "Explore the details", "fact_ids": ["F01", "F03"], "asset_ids": ["A01", "A02"]}
+      ]
+    },
+    {
+      "id": "V04", "need_id": "H02", "channel": "tiktok_shop_us", "locale": "en-US", "duration": 15,
+      "title": "未经证实的防水提案（拦截演练）", "scene": "水流场景。", "cta": "See the product details.",
+      "creative": {"type": "problem", "fields": {"problem": "担心进水", "solution": "防水演示待核证", "proof": "尚无商品测试报告", "limits": "防水宣传未经确认"}},
+      "shots": [
+        {"start": 0, "end": 4.5, "visual": "模仿竞品防水演示，画面应在策划审核时被拦截。", "voice": "100% waterproof.", "overlay": "100% Waterproof", "fact_ids": ["F04"], "asset_ids": ["A03"]},
+        {"start": 4.5, "end": 11.3, "visual": "展示未经证实的防水动作，待事实审核。", "voice": "", "overlay": "", "fact_ids": ["F04"], "asset_ids": ["A03"]},
+        {"start": 11.3, "end": 15, "visual": "商品整体结束，待补充真实授权主图。", "voice": "", "overlay": "", "fact_ids": ["F01"], "asset_ids": ["A01"]}
+      ]
+    }
+  ],
+  "unit_economics": {
+    "currency": "USD", "sale_price": "24.90", "discount": "2.00", "product_cost": "7.00", "packaging": "0.60",
+    "freight": "3.40", "duty_tax": "0.50", "platform_fee": "2.20", "payment_fee": "0.70", "expected_return_cost": "0.40", "other_variable_cost": "0.30", "ad_cost_per_order": "3.00"
+  },
+  "note": {
+    "title": "一个收纳包如何找到出海短视频思路？（模拟演练）",
+    "paragraphs": [
+      {"text": "这是一份虚拟商品的运营练习。先从小红书收纳场景中整理需求假设，再看目标市场怎样描述日常小物整理。", "fact_ids": [], "source_ids": ["X01", "X02", "M01", "M02"]},
+      {"text": "这次把灰色收纳包、拉链细节和小件整理用途做成两条不同开场的 15 秒脚本；防水资料还没有确认，所以暂时从制作方案中去掉。", "fact_ids": ["F01", "F02", "F03"], "source_ids": ["P01", "X03", "M03"]},
+      {"text": "成片前先核对商品与字幕，之后用同一观察窗口记录留存、点击和订单。实际效果需要真实数据回访才能判断。", "fact_ids": [], "source_ids": []}
+    ],
+    "tags": ["跨境电商", "短视频策划", "小红书运营", "模拟演练"], "relationship": "none", "ai_assisted": true
+  }
+}

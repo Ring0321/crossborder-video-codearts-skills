@@ -1,0 +1,12 @@
+{
+  "kind": "xhs-crossborder-review",
+  "version": 1,
+  "sku": "DEMO-POUCH",
+  "creative_id": "demo-creative",
+  "variant_id": "V01",
+  "output_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "status": "human_review",
+  "note": "示例字段：成片 SHA-256 应由实际文件计算。",
+  "issues": []
+}
+

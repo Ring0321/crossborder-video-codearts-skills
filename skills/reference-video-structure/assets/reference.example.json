@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "demo": true,
+  "references": [
+    {
+      "id": "R01",
+      "file": "reference.mp4",
+      "permission": "owned",
+      "source_id": "DEMO-AUTHORIZED",
+      "market": "US",
+      "locale": "en-US",
+      "observed_on": "2026-01-01"
+    }
+  ]
+}
+

@@ -1,0 +1,26 @@
+# Illustrative service unit. Substitute installed paths, owner, and measured quotas.
+[Unit]
+Description=Example isolated analysis service
+After=network.target
+
+[Service]
+Type=simple
+User=analysis-example
+Group=analysis-example
+WorkingDirectory=/opt/analysis-example/current
+EnvironmentFile=/etc/analysis-example/service.env
+ExecStart=/opt/analysis-example/runtime/bin/python -B /opt/analysis-example/current/server.py
+Restart=on-failure
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/analysis-example
+IPAddressDeny=any
+IPAddressAllow=127.0.0.0/8 ::1/128
+CPUQuota=75%
+MemoryMax=1400M
+
+[Install]
+WantedBy=multi-user.target
+

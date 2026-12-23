@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "demo": true,
+  "tests": [
+    {
+      "test_id": "TEST-HOOK",
+      "design": "randomized",
+      "randomization_confirmed": true,
+      "independent_units_confirmed": true,
+      "metric": "hold_3s_pct",
+      "alpha": "0.05",
+      "power": "0.8",
+      "baseline_rate": "0.60",
+      "target_rate": "0.65"
+    }
+  ]
+}

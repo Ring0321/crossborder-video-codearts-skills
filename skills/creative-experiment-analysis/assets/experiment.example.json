@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "demo": true,
+  "market": "US",
+  "metric": "3s_view_rate",
+  "denominator": "eligible_viewers",
+  "unit": "independent_viewer",
+  "alpha": 0.05,
+  "power": 0.8,
+  "baseline": 0.6,
+  "minimum_effect": 0.05,
+  "design": {
+    "randomized": true,
+    "same_window": true,
+    "same_metric": true,
+    "independent_units": true,
+    "single_variable": "opening"
+  },
+  "variants": [
+    {
+      "id": "A",
+      "successes": 480,
+      "total": 800
+    },
+    {
+      "id": "B",
+      "successes": 550,
+      "total": 850
+    }
+  ]
+}
+

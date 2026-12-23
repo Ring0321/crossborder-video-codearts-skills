@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.runtime/
+.env
+.env.*
+*.pem
+*.key
+*.log
+

@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "demo": true,
+  "observations": [
+    {
+      "id": "CN-01",
+      "market": "CN",
+      "kind": "domestic_anchor",
+      "observed_on": "2026-01-01",
+      "locator": "https://example.invalid/cn/1",
+      "permission": "public_reference",
+      "text": "通勤小物需要分类整理"
+    },
+    {
+      "id": "US-01",
+      "market": "US",
+      "kind": "market_observation",
+      "observed_on": "2026-01-01",
+      "locator": "https://example.invalid/us/1",
+      "permission": "public_reference",
+      "text": "Need a compact organizer"
+    },
+    {
+      "id": "US-02",
+      "market": "US",
+      "kind": "market_observation",
+      "observed_on": "2026-01-02",
+      "locator": "https://example.invalid/us/1",
+      "permission": "public_reference",
+      "text": "Revisit the same observation"
+    },
+    {
+      "id": "US-03",
+      "market": "US",
+      "kind": "market_observation",
+      "observed_on": "2026-01-01",
+      "locator": "https://example.invalid/us/2",
+      "permission": "public_reference",
+      "text": "Prefer no additional pouch"
+    },
+    {
+      "id": "JP-01",
+      "market": "JP",
+      "kind": "market_observation",
+      "observed_on": "2026-01-01",
+      "locator": "https://example.invalid/jp/1",
+      "permission": "public_reference",
+      "text": "小物を収納する"
+    }
+  ],
+  "relations": [
+    {
+      "anchor_id": "CN-01",
+      "source_id": "US-01",
+      "stance": "support",
+      "confirmed": true
+    },
+    {
+      "anchor_id": "CN-01",
+      "source_id": "US-02",
+      "stance": "support",
+      "confirmed": true
+    },
+    {
+      "anchor_id": "CN-01",
+      "source_id": "US-03",
+      "stance": "oppose",
+      "confirmed": true
+    },
+    {
+      "anchor_id": "CN-01",
+      "source_id": "JP-01",
+      "stance": "support",
+      "confirmed": false
+    }
+  ]
+}
+

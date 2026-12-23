@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "demo": true,
+  "events": [
+    {
+      "action": "submit",
+      "role": "planner",
+      "expected_version": 0
+    },
+    {
+      "action": "start",
+      "role": "creator",
+      "expected_version": 1
+    },
+    {
+      "action": "sample_ready",
+      "role": "creator",
+      "expected_version": 2,
+      "output_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "action": "approve",
+      "role": "reviewer",
+      "expected_version": 3,
+      "output_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "action": "deliver",
+      "role": "creator",
+      "expected_version": 4,
+      "output_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ]
+}
+

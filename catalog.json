@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "name": "crossborder-video-codearts-skills",
+  "groups": [
+    {
+      "title": "跨境业务与内容研发",
+      "skills": [
+        {
+          "id": "xhs-crossborder-commerce",
+          "title": "跨境内容智能策划",
+          "short": "跨境内容智能策划",
+          "detail": "完整 v4 助理，关键词、语义、策划、视频、核验及创意反馈实际 CLI"
+        },
+        {
+          "id": "market-evidence-workflow",
+          "title": "跨境市场证据核验",
+          "short": "市场证据核验",
+          "detail": "来源去重、跨市场支持/反例与证据清单验证"
+        },
+        {
+          "id": "product-fact-and-asset",
+          "title": "商品事实与素材授权",
+          "short": "商品事实与素材授权",
+          "detail": "SKU 事实、素材权利、文件与 SHA-256 校验"
+        },
+        {
+          "id": "creative-experiment-analysis",
+          "title": "运营试验与创意迭代",
+          "short": "运营试验与创意迭代",
+          "detail": "真实 statsmodels 样本量、二项指标置信区间与试验条件"
+        }
+      ]
+    },
+    {
+      "title": "AI 视频与模型工程",
+      "skills": [
+        {
+          "id": "reference-video-structure",
+          "title": "参考视频结构分析",
+          "short": "参考视频结构分析",
+          "detail": "复用真实媒体引擎的分镜、关键帧、OCR、ASR"
+        },
+        {
+          "id": "multimodal-video-review",
+          "title": "成片多模态质量核验",
+          "short": "成片多模态核验",
+          "detail": "规格、字幕/语言、商品近似、声明与人工验收"
+        },
+        {
+          "id": "media-artifact-contract",
+          "title": "成片摘要与交接契约",
+          "short": "成片摘要与交接",
+          "detail": "核验报告与实际视频 SHA-256、SKU、创意绑定"
+        },
+        {
+          "id": "offline-model-runtime",
+          "title": "离线模型与运行环境",
+          "short": "离线模型与环境",
+          "detail": "实际依赖导入、FFmpeg、模型缓存及离线推理"
+        }
+      ]
+    },
+    {
+      "title": "平台研发与集成",
+      "skills": [
+        {
+          "id": "role-based-video-workflow",
+          "title": "多角色工作流与状态校验",
+          "short": "多角色工作流",
+          "detail": "策划、制作、审核、版本及视频关联状态"
+        },
+        {
+          "id": "native-skill-integration",
+          "title": "原生接口与 Skill 接入",
+          "short": "原生接口与 Skill 接入",
+          "detail": "原生字段、代理、转换、旧路径和正反例"
+        },
+        {
+          "id": "async-analysis-sidecar",
+          "title": "独立分析服务与异步任务",
+          "short": "独立分析与异步队列",
+          "detail": "SQLite 参考队列、原子认领、资源和所有者隔离"
+        },
+        {
+          "id": "secure-media-ingest",
+          "title": "媒体上传与压缩包边界",
+          "short": "安全媒体上传",
+          "detail": "文件安全、ZIP 路径、容量、权限及任务隔离"
+        }
+      ]
+    },
+    {
+      "title": "云端交付与研发质量",
+      "skills": [
+        {
+          "id": "git-release-provenance",
+          "title": "Git 与发布一致性核对",
+          "short": "Git 与发布一致性",
+          "detail": "准确暂存、源码/ZIP/远端提交及哈希"
+        },
+        {
+          "id": "staged-service-rollout",
+          "title": "隔离预发布与正式上线",
+          "short": "隔离预发布与上线",
+          "detail": "独立环境、版本切换及原业务回归"
+        },
+        {
+          "id": "health-backup-rollback",
+          "title": "健康监控、备份与回滚",
+          "short": "健康监控与备份回滚",
+          "detail": "SQLite 一致备份、健康及应用回滚验证"
+        },
+        {
+          "id": "regression-evidence-review",
+          "title": "回归测试与真实验收",
+          "short": "回归测试与真实验收",
+          "detail": "执行证据、环境与数据类型、未覆盖项"
+        }
+      ]
+    }
+  ]
+}
+

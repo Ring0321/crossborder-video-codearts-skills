@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "demo": true,
+  "sku": "DEMO-POUCH",
+  "sources": [
+    {
+      "id": "FACT-SAMPLE",
+      "locator": "local synthetic product notes"
+    },
+    {
+      "id": "IMAGE-SAMPLE",
+      "locator": "self-created demo image"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "statement": "灰色收纳包带黑色拉链",
+      "confirmed": true,
+      "source_ids": [
+        "FACT-SAMPLE"
+      ]
+    },
+    {
+      "id": "F02",
+      "statement": "完全防水",
+      "confirmed": false,
+      "source_ids": [
+        "FACT-SAMPLE"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "A01",
+      "role": "main",
+      "file": "demo_product.png",
+      "rights": "owned",
+      "source_ids": [
+        "IMAGE-SAMPLE"
+      ]
+    },
+    {
+      "id": "A02",
+      "role": "reference",
+      "file": "competitor.jpg",
+      "rights": "reference_only",
+      "source_ids": [
+        "FACT-SAMPLE"
+      ]
+    }
+  ]
+}
+

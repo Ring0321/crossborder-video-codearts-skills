@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "demo": true,
+  "description": "两份自制模拟视频用于实际离线镜头分析、语音转写、OCR 和成片验收。示范视频未由网站生成，且不代表实际商品或商业承诺。",
+  "references": [
+    {
+      "id": "R-GOOD",
+      "file": "demo_good.mp4",
+      "permission": "owned",
+      "source_id": "DEMO-REF-GOOD",
+      "market": "US",
+      "locale": "en-US",
+      "observed_on": "2026-11-12"
+    },
+    {
+      "id": "R-BAD",
+      "file": "demo_bad.mp4",
+      "permission": "owned",
+      "source_id": "DEMO-REF-BAD",
+      "market": "US",
+      "locale": "en-US",
+      "observed_on": "2026-11-12"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "QA-GOOD",
+      "file": "demo_good.mp4",
+      "permission": "owned",
+      "source_id": "DEMO-OUT-GOOD",
+      "market": "US",
+      "locale": "en-US",
+      "observed_on": "2026-11-12",
+      "variant_id": "V01",
+      "target_resolution": "768P",
+      "watchlist": [{"fact_id": "F04", "phrases": ["100% waterproof", "waterproof"]}],
+      "safe_area": {"left": 0.05, "top": 0.06, "right": 0.95, "bottom": 0.88}
+    },
+    {
+      "id": "QA-BAD",
+      "file": "demo_bad.mp4",
+      "permission": "owned",
+      "source_id": "DEMO-OUT-BAD",
+      "market": "US",
+      "locale": "en-US",
+      "observed_on": "2026-11-12",
+      "variant_id": "V01",
+      "target_resolution": "768P",
+      "watchlist": [{"fact_id": "F04", "phrases": ["100% waterproof", "waterproof"]}],
+      "safe_area": {"left": 0.05, "top": 0.06, "right": 0.95, "bottom": 0.88}
+    }
+  ]
+}

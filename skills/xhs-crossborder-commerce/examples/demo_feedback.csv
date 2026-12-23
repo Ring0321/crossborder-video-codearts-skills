@@ -1,0 +1,4 @@
+variant_id,test_id,sample_type,channel,market,locale,placement,objective,audience,start_date,end_date,attribution,metric_definition,currency,changed_variable,primary_metric,impressions,video_starts,views_3s,completions,clicks,click_orders,orders,ad_spend,attributed_revenue
+V01,TEST-HOOK,simulated,tiktok_shop_us,US,en-US,商品短视频,内容留存,通勤和短途旅行成年消费者,2026-11-15,2026-11-21,模拟7日点击归因,模拟同口径播放开始与三秒观看,USD,hook,hold_3s_pct,1000,800,480,200,30,3,4,12.00,99.60
+V02,TEST-HOOK,simulated,tiktok_shop_us,US,en-US,商品短视频,内容留存,通勤和短途旅行成年消费者,2026-11-15,2026-11-21,模拟7日点击归因,模拟同口径播放开始与三秒观看,USD,hook,hold_3s_pct,1100,850,550,240,44,4,5,14.00,124.50
+V03,TEST-AMZ,simulated,amazon_sponsored_brands_video,US,en-US,Sponsored Brands Video,流量,商品搜索消费者,2026-11-15,2026-11-21,模拟归因待核,模拟口径,USD,hook,ctr_pct,0,,,,0,,,0,
